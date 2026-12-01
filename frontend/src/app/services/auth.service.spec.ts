@@ -5,7 +5,8 @@ import {
 } from "@angular/common/http/testing";
 import { TestBed } from "@angular/core/testing";
 import { firstValueFrom } from "rxjs";
-import { AuthService, AuthUser } from "./auth.service";
+import { AuthService } from "./auth.service";
+import { AuthUser } from "../models/auth.model";
 
 const usuario: AuthUser = {
   id: 3,

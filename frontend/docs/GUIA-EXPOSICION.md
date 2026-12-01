@@ -15,6 +15,7 @@ CRUD significa crear, leer, actualizar y eliminar.
 | `src/app/pages/recursos/catalogo.ts` y `.html` | Cargan y muestran los recursos; permiten buscar y filtrar. |
 | `src/app/pages/recursos/editor-recurso.ts` y `.html` | Un mismo formulario crea o edita. Valida los campos antes de enviar. |
 | `src/app/pages/recursos/detalle-recurso.ts` y `.html` | Muestran el material y permiten editar o confirmar su eliminación. |
+| `src/app/models/` | Define los modelos del frontend (`AuthUser`, `AuthSession`, `ResourceCreate`, `ResourceResponse`, `ResourceUpdate`) que describen los datos que envía y recibe la API. |
 | `src/app/services/resource.service.ts` | Contiene las cinco operaciones HTTP que llaman al FastAPI. |
 
 `src/app/pages/inicio/` presenta el proyecto. `src/styles.css` define estilos compartidos y adaptación a pantallas pequeñas. `core/api-error.ts` transforma errores del servidor en mensajes para el usuario. `environments/environment.ts` guarda la dirección base de la API.
@@ -33,6 +34,7 @@ Para editar se utiliza el mismo formulario, pero primero se carga el recurso y a
 - Signal: mantiene un valor y actualiza la vista cuando cambia.
 - Formulario reactivo: agrupa campos y sus validaciones.
 - Servicio HTTP: centraliza la comunicación con el backend.
+- Modelo: interfaz de TypeScript que describe la forma de los datos (por ejemplo, un recurso o una sesión) y da tipado seguro entre los componentes y la API.
 - Observable: recibe el resultado de una petición; puede terminar correctamente o con error.
 
 ## Guion corto

@@ -2,18 +2,11 @@ import { inject, Injectable } from "@angular/core";
 import { HttpClient, HttpParams } from "@angular/common/http";
 import { map, Observable, timeout } from "rxjs";
 import { environment } from "../../environments/environment";
-export interface ResourceCreate {
-  title: string;
-  description: string;
-  university: string;
-  category: string;
-  file_url: string | null;
-}
-export interface ResourceResponse extends ResourceCreate {
-  id: number;
-  created_at: string;
-}
-export type ResourceUpdate = Partial<ResourceCreate>;
+import type {
+  ResourceCreate,
+  ResourceResponse,
+  ResourceUpdate,
+} from "../models/resource.model";
 export function safeResourceUrl(raw: string | null | undefined): string | null {
   if (!raw?.trim()) return null;
   try {

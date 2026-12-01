@@ -2,7 +2,8 @@ import { provideHttpClient } from "@angular/common/http";
 import { TestBed } from "@angular/core/testing";
 import { provideRouter, Router, UrlTree } from "@angular/router";
 import { routes } from "../app.routes";
-import { AuthService, AuthUser } from "../services/auth.service";
+import { AuthUser } from "../models/auth.model";
+import { AuthService } from "../services/auth.service";
 import { authGuard, guestGuard } from "./auth.guard";
 
 const usuario: AuthUser = {

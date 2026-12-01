@@ -5,7 +5,7 @@ import {
 } from "@angular/common/http/testing";
 import { ComponentFixture, TestBed } from "@angular/core/testing";
 import { provideRouter, Router } from "@angular/router";
-import { AuthUser } from "../../services/auth.service";
+import { AuthUser } from "../../models/auth.model";
 import { Login } from "./login";
 import { Registro } from "./registro";
 

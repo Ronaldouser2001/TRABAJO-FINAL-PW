@@ -5,9 +5,9 @@ import {
   HttpTestingController,
 } from "@angular/common/http/testing";
 import { firstValueFrom } from "rxjs";
+import { ResourceResponse } from "../models/resource.model";
 import {
   ResourceService,
-  ResourceResponse,
   safeResourceUrl,
 } from "./resource.service";
 import { apiError } from "../core/api-error";

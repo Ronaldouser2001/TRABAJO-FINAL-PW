@@ -11,8 +11,8 @@ import {
   Subject,
   switchMap,
 } from "rxjs";
+import { ResourceResponse } from "../../models/resource.model";
 import {
-  ResourceResponse,
   ResourceService,
   safeResourceUrl,
 } from "../../services/resource.service";

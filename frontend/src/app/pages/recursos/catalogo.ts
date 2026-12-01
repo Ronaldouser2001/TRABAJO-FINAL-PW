@@ -3,10 +3,8 @@ import { FormControl, ReactiveFormsModule } from "@angular/forms";
 import { ActivatedRoute, RouterLink } from "@angular/router";
 import { toSignal } from "@angular/core/rxjs-interop";
 import { catchError, map, of, startWith, Subject, switchMap } from "rxjs";
-import {
-  ResourceResponse,
-  ResourceService,
-} from "../../services/resource.service";
+import { ResourceResponse } from "../../models/resource.model";
+import { ResourceService } from "../../services/resource.service";
 import { apiError } from "../../core/api-error";
 interface Estado {
   cargando: boolean;

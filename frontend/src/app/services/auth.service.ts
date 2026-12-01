@@ -2,30 +2,12 @@ import { HttpClient } from "@angular/common/http";
 import { computed, inject, Injectable, signal } from "@angular/core";
 import { map, Observable, switchMap, tap, timeout } from "rxjs";
 import { environment } from "../../environments/environment";
-
-export interface AuthUser {
-  id: number;
-  full_name: string;
-  email: string;
-  role: string;
-  created_at: string;
-}
-
-export interface LoginRequest {
-  email: string;
-  password: string;
-}
-
-export interface RegisterRequest extends LoginRequest {
-  full_name: string;
-  role: string;
-}
-
-export interface AuthSession {
-  access_token: string;
-  token_type: string;
-  user: AuthUser;
-}
+import type {
+  AuthSession,
+  AuthUser,
+  LoginRequest,
+  RegisterRequest,
+} from "../models/auth.model";
 
 const TOKEN_KEY = "runared_token";
 const USER_KEY = "runared_user";
